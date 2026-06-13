@@ -1,0 +1,1 @@
+import{j as t,L as o}from"./index-5gkru75-.js";const s=()=>t.jsxs("div",{className:"mx-auto max-w-3xl px-6 py-24 text-center",children:[t.jsx("h1",{className:"font-display text-3xl font-semibold",children:"Destination not found"}),t.jsx(o,{to:"/study-abroad",className:"mt-4 inline-block text-gold",children:"← Back to study abroad"})]});export{s as notFoundComponent};
